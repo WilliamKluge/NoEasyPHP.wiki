@@ -8,3 +8,5 @@ Getting Started
 
 * [Prerequisites](https://github.com/WilliamKluge/NoEasyPHP/wiki/Prerequisites)
 * [Setting up the Docker Environment](https://github.com/WilliamKluge/NoEasyPHP/wiki/Setting-up-the-Docker-enviroment)
+
+[Tips and Tricks for Using Docker in a Web Development Environment](https://github.com/WilliamKluge/NoEasyPHP/wiki/Tips-and-Tricks-for-Using-Docker-in-a-Web-Development-Environment)
