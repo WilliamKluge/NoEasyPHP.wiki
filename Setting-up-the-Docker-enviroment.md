@@ -20,7 +20,7 @@ Create a new folder wherever you want your project to live. If you want to be co
 * Open a text editor and paste your path in. Replace `C:\` with `//c/` and replace any `\`s with `/`s.
 * Now paste in the command I gave above, replace `/my/local/data/directory` with the path you just edited. Copy and paste the edited command into your terminal and run it. That's all folks!
 ## A Small Note for Quality of Life
-You probably want to save your Docker command to a file so that it can be easily used later. Or, if you're cool, make it into a [bash](https://linuxconfig.org/bash-scripting-tutorial) or [batch](https://www.tutorialspoint.com/batch_script/) script for OS X and Windows respectively.
+You probably want to save your Docker command to a file so that it can be easily used later. Or, if you're cool, make it into a [bash](https://linuxconfig.org/bash-scripting-tutorial) or [batch](https://www.tutorialspoint.com/batch_script/) script for OS X or Windows respectively.
 
 # What's next?
 Just throw your PHP files in ~/git/MyPHPProject and you'll see them on `127.0.0.1:8080`. That's it!
