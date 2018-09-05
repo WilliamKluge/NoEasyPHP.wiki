@@ -1,1 +1,1 @@
-This guide assumes you already have set up [git](https://git-scm.com/downloads) and installed your OS's version of [Docker](https://www.docker.com/get-started).
+This guide assumes you already have set up [git](https://git-scm.com/downloads) and installed your OS's version of [Docker](https://www.docker.com/get-started) (for Windows you need [Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/)).
