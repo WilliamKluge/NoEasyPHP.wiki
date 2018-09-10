@@ -1,4 +1,4 @@
-# Docker Images
+# Docker Images, Docker Compose, Devilbox, and you.
 Docker runs things called images. Simply put, a Docker image defines what operating system will be run and what software will be installed on that image. We will be using a few docker images that are linked together using docker compose. Devilbox runs a few containers that provide a LAMP (Linux, Apache, MySQL, PHP) stack with some nice extra features to make our lives as developers a bit easier.
 ## A Little More Knowledge about Docker
 There are many Docker images that will run almost any software configuration you can imagine. Need to compile Linux only code on your computer? [There's an image for that.](https://hub.docker.com/r/utgarda/debian-build-essentials-git/~/dockerfile/) Want to develop some python code and guarantee that your entire environment will be the same no matter what computer your on? [There is an official repository that lets you do that.](https://hub.docker.com/_/python/) Not finding what you need? No problem, just learn [how to write your own Dockerfile](https://docs.docker.com/compose/gettingstarted/#step-4-build-and-run-your-app-with-compose) and you will be all set.
