@@ -23,6 +23,19 @@ This file tells Devilbox everything you want to run and how it should be set up.
 ## Starting the Devilbox
 Just run `docker-compose up`.
 
+Congratulations! If you made it this far Devilbox is now able to run on your computer. We aren't done with everything yet, but we're close. Go ahead and check out `127.0.0.1` to see Devilbox's amazing command center! This page will tell you everything about your current setup.
+
+# Setting up a Project in Devilbox
+Devilbox makes this ridiculously easy.
+1. Create a new project folder in Devilbox's data directory. You can do this in your file explorer, or from a command line. On Mac, just run `mkdir data/www/my-project`.
+2. Create a htdocs folder in the folder you just made. *This is where you put all of the files for Devilbox to serve. This is where your website's code lives*. Again, do this in a file explorer or `mkdir data/www/my-project/htdocs`
+3. Create a DNS entry for your project. Going to `127.0.0.1` all the time is pretty lame, right? And what if you want more than one website running on your machine at a time? Are you supposed to start/stop your webserver all the time or run multiple instances manually?! No! That's boring! Devilbox will automatically create a domain name for any local project you create, we just need to tell our computers what is going on. For information on how to do this, just check out the section in [the official Devilbox documentation](https://devilbox.readthedocs.io/en/stable/getting-started/create-your-first-project.html#step-4-create-a-dns-entry). After you do this step, you can visit the project on `my-project.loc`, much cooler than 127.0.0.1.
+
+Alright, you're done! Unless you want to get into some more advanced things, your Devilbox environment is all set up (but remember that you need to start Devilbox if it is ever closed)! Go ahead and start developing. If you have any issues, please check out [Tips and Tricks for Using Devilbox in a Web Development Environment](https://github.com/WilliamKluge/NoEasyPHP/wiki/Tips-and-Tricks-for-Using-Devilbox-in-a-Web-Development-Environment)
+
+<br/>
+
+#### Information about this page
 This page contains information tested and verified as valid on the following platforms:
 
 macOS High Sierra 10.13.5 (17F77)
