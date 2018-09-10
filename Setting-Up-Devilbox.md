@@ -24,4 +24,5 @@ This file tells Devilbox everything you want to run and how it should be set up.
 Just run `docker-compose up`.
 
 This page contains information tested and verified as valid on the following platforms:
+
 macOS High Sierra 10.13.5 (17F77)
