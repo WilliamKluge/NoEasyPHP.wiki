@@ -9,4 +9,4 @@ Getting Started
 * [Prerequisites](https://github.com/WilliamKluge/NoEasyPHP/wiki/Prerequisites)
 * [Setting Up Devilbox](https://github.com/WilliamKluge/NoEasyPHP/wiki/Setting-Up-Devilbox)
 
-[Tips and Tricks for Using Docker in a Web Development Environment](https://github.com/WilliamKluge/NoEasyPHP/wiki/Tips-and-Tricks-for-Using-Docker-in-a-Web-Development-Environment)
+[Tips and Tricks for Using Devilbox in a Web Development Environment](https://github.com/WilliamKluge/NoEasyPHP/wiki/Tips-and-Tricks-for-Using-Devilbox-in-a-Web-Development-Environment)
