@@ -10,3 +10,5 @@ Getting Started
 * [Setting Up Devilbox](https://github.com/WilliamKluge/NoEasyPHP/wiki/Setting-Up-Devilbox)
 
 [Tips and Tricks for Using Devilbox in a Web Development Environment](https://github.com/WilliamKluge/NoEasyPHP/wiki/Tips-and-Tricks-for-Using-Devilbox-in-a-Web-Development-Environment)
+
+[Advanced Web Development Techniques with Devilbox](https://github.com/WilliamKluge/NoEasyPHP/wiki/Advanced-Web-Development-Techniques-with-Devilbox)
