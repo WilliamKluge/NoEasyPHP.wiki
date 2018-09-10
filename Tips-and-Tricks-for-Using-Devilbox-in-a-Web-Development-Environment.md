@@ -1,3 +1,9 @@
+# How to Start/Stop Devilbox
+## Start
+Run `docker-compose up` in the devilbox directory
+## Stop
+Hit `ctrl-c` in the terminal window that you ran `docker-compose up` in.
+
 # Common Errors
 ## Error starting userland proxy: Bind for 0.0.0.0:80: unexpected error
 (Seen on macOS)
