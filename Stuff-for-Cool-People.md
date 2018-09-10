@@ -5,3 +5,5 @@ To give everyone a fair warning, this section includes using tools far outside t
 Laravel is a web development framework that simplifies the web development process in the long run. Spend less time mucking about in PHP and HTML, and more time actually making your website.
 ## Setting up Laravel
 I'm don't plan on writing abridged walkthroughs for this page, just follow the steps [here](https://github.com/cytopia/devilbox/blob/master/docs/examples/setup-laravel.rst) and you'll be set to use Laravel.
+
+Note: You'll need to make a new project for this to work. You can bring in your current work later, don't worry.
