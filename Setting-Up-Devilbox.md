@@ -15,7 +15,7 @@ This part is fairly simple. In your favorite command line tool (probably Termina
 This file tells Devilbox everything you want to run and how it should be set up. Essentially, this is the main place where we can control how Devilbox behaves.
 ### How to set it up
 1. `cd` into the devilbox directory (if you still have the window open where we downloaded devilbox, just run `cd devilbox`
-2. `cp` (copy) the example env file into one we will actually use. `cp env-example .env` Windows users can skip the rest of these steps.
+2. `cp` (`copy` on Windows) the example env file into one we will actually use. `cp env-example .env` Windows users can skip the rest of these steps.
 3. Find your user id and your group id. Do this by running `id -u` and `id -g` (take note of these numbers)
 4. Open your .env file in your favorite text editor.
 5. Edit the variables `NEW_UID` and `NEW_GID` to match the output of the two commands we just ran.
