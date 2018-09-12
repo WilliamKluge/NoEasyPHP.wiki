@@ -17,8 +17,10 @@ This file tells Devilbox everything you want to run and how it should be set up.
 1. `cd` into the devilbox directory (if you still have the window open where we downloaded devilbox, just run `cd devilbox`
 2. `cp` (`copy` on Windows) the example env file into one we will actually use. `cp env-example .env` Windows users can skip the rest of these steps.
 3. Find your user id and your group id. Do this by running `id -u` and `id -g` (take note of these numbers)
-4. Open your .env file in your favorite text editor.
+4. Open your .env file in your favorite command line text editor.*
 5. Edit the variables `NEW_UID` and `NEW_GID` to match the output of the two commands we just ran.
+
+*The .env file is hidden, so unless you change your system configuration it will not show up in Finder or File Explorer. That means you have to edit in a command line text editor, such as `nano` on OS X and Linux or `edit` on Windows.
 
 ## Starting the Devilbox
 Just run `docker-compose up`.
