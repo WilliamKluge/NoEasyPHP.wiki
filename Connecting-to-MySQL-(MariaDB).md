@@ -13,3 +13,4 @@ If you get an error about security, add `https://` to the start of the URL you a
 
 # Using phpMyAdmin
 To run SQL scrips on your database, just click on the SQL tab.
+![Shows where to click in phpMyAdmin to run SQL](https://github.com/WilliamKluge/NoEasyPHP/blob/master/images/phpmyadmin-sql-editor.png)
