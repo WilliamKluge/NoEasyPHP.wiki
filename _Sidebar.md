@@ -8,6 +8,7 @@ Getting Started
 
 * [Prerequisites](https://github.com/WilliamKluge/NoEasyPHP/wiki/Prerequisites)
 * [Setting Up Devilbox](https://github.com/WilliamKluge/NoEasyPHP/wiki/Setting-Up-Devilbox)
+* [Connecting to MySQL](https://github.com/WilliamKluge/NoEasyPHP/wiki/Connecting-to-MySQL-(MariaDB))
 
 [Tips and Tricks for Using Devilbox in a Web Development Environment](https://github.com/WilliamKluge/NoEasyPHP/wiki/Tips-and-Tricks-for-Using-Devilbox-in-a-Web-Development-Environment)
 
