@@ -7,3 +7,8 @@ Laravel is a web development framework that simplifies the web development proce
 I'm don't plan on writing abridged walkthroughs for this page, just follow the steps [here](https://github.com/cytopia/devilbox/blob/master/docs/examples/setup-laravel.rst) and you'll be set to use Laravel.
 
 Note: You'll need to make a new project for this to work. You can bring in your current work later, don't worry.
+
+# Using Only the Required Docker Containers and Running the Background
+To start only the docker containers we need _and_ have Docker run in the background (no need to keep the terminal open), just run `docker-compose up -d httpd php mysql` (make sure you're in your Devilbox directory). If you want to see all the debug stuff again, just remove the `-d`.
+
+To stop Docker containers running in the background, we just need to run `docker-compose down` (again, make sure you're in your Devilbox directory).
