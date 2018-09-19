@@ -35,5 +35,5 @@ Many developers already have a database running on their machine. You don't need
 2. Look for the line that has the variable `HOST_PORT_MYSQL`
 3. Change the value of `HOST_PORT_MYSQL` from 3306 to a port of your choosing (I used 3307)
 4. Save your .env file
-5. In your tool's connection settings, change the port your using to 3307
+5. In your tool's connection settings, change the port your using to 3307 (or whatever you changed the port to in your .env file)
 That's all there is to it! Now your environment is completely set up to use Devilbox!
