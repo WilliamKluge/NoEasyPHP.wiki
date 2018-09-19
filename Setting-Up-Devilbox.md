@@ -40,4 +40,4 @@ Alright, you're done! Unless you want to get into some more advanced things, you
 #### Information about this page
 This page contains information tested and verified as valid on the following platforms:
 
-macOS High Sierra 10.13.5 (17F77)
+macOS High Sierra and Windows 10
